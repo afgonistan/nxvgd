@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1110px;
+  margin: 0 auto;
+}
+
+.dianalog {
+  width: 100%;
+  height: 1025px;
+  background-image: url("./bg-img.png");
+  background-size: cover;
+}
+
+.nuyer {
+  color: orange;
+  font-size: 20px;
+}
+
+.metro {
+  display: flex;
+  justify-content: space-between;
+}
+
+.iyer {
+  color: white;
+  font-size: 20px;
+}
+
+.muyer {
+  color: white;
+  font-size: 50px;
+}
+
+.noter {
+  font-size: 20px;
+  color: bisque;
+  width: 900px;
+}
+
+.miyr {
+  width: 30px;
+}
+
+.vury {
+  display: flex;
+  gap: 50px;
+}
+
+.biter {
+  width: 300px;
+  background-color: black;
+  color: white;
+}
+
+.biter img {
+  width: 100%;
+}
+
+.huryer {
+  background-color: grey;
+}
+
+h2 {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.firg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
